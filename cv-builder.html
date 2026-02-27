@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV Builder — WorkHard</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="container">
+      <a class='logo' href='/'>
+        <div class="logo-icon">W</div>
+        WorkHard
+      </a>
+      <nav class="nav">
+        <a href='/'>Recommendations</a>
+        <a class='active' href='/resume'>Resume</a>
+        <a href="#" class="nav-dropdown">About us</a>
+      </nav>
+      <div class="header-actions">
+        <div class="header-icon">&#x2661;</div>
+        <div class="header-icon">&#x1F514;</div>
+        <a class='header-avatar' href='/account'>OK</a>
+      </div>
+      <button class="mobile-menu-btn" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== BUILDER LAYOUT ===== -->
+  <section class="section" style="padding-top: 24px;">
+    <div class="container">
+      <div class="builder-layout">
+
+        <!-- === LEFT: Steps Sidebar === -->
+        <div class="builder-steps">
+          <a href="#personal-info" class="step-item completed">
+            <span class="step-number">&#x2713;</span>
+            Personal Info
+          </a>
+          <a href="#work-experience" class="step-item completed">
+            <span class="step-number">&#x2713;</span>
+            Work Experience
+          </a>
+          <a href="#education" class="step-item completed">
+            <span class="step-number">&#x2713;</span>
+            Education
+          </a>
+          <a href="#skills" class="step-item completed">
+            <span class="step-number">&#x2713;</span>
+            Skills
+          </a>
+          <a href="#about-me" class="step-item completed">
+            <span class="step-number">&#x2713;</span>
+            About Me
+          </a>
+          <a href="#ai-review" class="step-item active">
+            <span class="step-number">6</span>
+            AI Review
+          </a>
+        </div>
+
+        <!-- === RIGHT: Builder Content === -->
+        <div class="builder-content">
+
+          <!-- AI Assistant Banner -->
+          <div class="ai-panel">
+            <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 12px;">
+              <div class="ai-icon">&#x2728;</div>
+              <h2 style="font-size: 1.25rem; font-weight: 700;">AI will help you create an ATS-optimized resume</h2>
+            </div>
+            <p style="font-size: 0.875rem; color: var(--gray-600); line-height: 1.6;">Get real-time suggestions for skills, descriptions, and formatting. Our AI ensures your CV passes automated screening systems used by 90% of employers.</p>
+          </div>
+
+          <!-- Section 1: Personal Information -->
+          <div id="personal-info" class="card" style="padding: 28px; margin-bottom: 16px;">
+            <div class="cvb-section-header">
+              <h3>Personal Information</h3>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">First Name</label>
+                <input type="text" class="form-input" value="Oleksandr" placeholder="Your first name">
+              </div>
+              <div class="form-group">
+                <label class="form-label">Last Name</label>
+                <input type="text" class="form-input" value="Korobtsov" placeholder="Your last name">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-input" value="oleksandr@email.com" placeholder="your@email.com">
+              </div>
+              <div class="form-group">
+                <label class="form-label">Phone</label>
+                <input type="tel" class="form-input" value="+380 99 123 4567" placeholder="+380 XX XXX XXXX">
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Location</label>
+              <input type="text" class="form-input" value="Kyiv, Ukraine" placeholder="City, Country">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Professional Title</label>
+              <input type="text" class="form-input" value="Junior UX/UI Designer" placeholder="e.g. Junior UX/UI Designer">
+            </div>
+          </div>
+
+          <!-- Section 2: Work Experience -->
+          <div id="work-experience" class="card" style="padding: 28px; margin-bottom: 16px;">
+            <div class="cvb-section-header">
+              <h3>Work Experience</h3>
+              <button class="btn btn-outline-dark btn-sm">&#x2795; Add</button>
+            </div>
+
+            <!-- Experience Entry 1 -->
+            <div class="cvb-experience-entry">
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label">Job Title</label>
+                  <input type="text" class="form-input" value="UX/UI Design Intern" placeholder="e.g. UX Designer">
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Company</label>
+                  <input type="text" class="form-input" value="CreativeStudio Agency" placeholder="Company name">
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label">Start Date</label>
+                  <input type="text" class="form-input" value="Jun 2024" placeholder="MM/YYYY">
+                </div>
+                <div class="form-group">
+                  <label class="form-label">End Date</label>
+                  <input type="text" class="form-input" value="Dec 2024" placeholder="MM/YYYY or Present">
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Description</label>
+                <textarea class="form-textarea" placeholder="Describe your responsibilities and achievements...">Assisted senior designers in creating wireframes and prototypes for mobile applications. Conducted user research interviews and created persona documents. Redesigned onboarding flow resulting in improved user engagement.</textarea>
+              </div>
+              <!-- AI Suggestion -->
+              <div class="cvb-ai-suggestion">
+                <span class="cvb-ai-suggestion-icon">&#x2728;</span>
+                <div>
+                  <strong>AI suggestion:</strong> Focus on measurable outcomes. Try: "Redesigned onboarding flow, reducing drop-off rate by 18% across 3 screens."
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section 3: Education -->
+          <div id="education" class="card" style="padding: 28px; margin-bottom: 16px;">
+            <div class="cvb-section-header">
+              <h3>Education</h3>
+              <button class="btn btn-outline-dark btn-sm">&#x2795; Add</button>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Degree</label>
+                <input type="text" class="form-input" value="Bachelor of Design" placeholder="e.g. Bachelor of Science">
+              </div>
+              <div class="form-group">
+                <label class="form-label">Institution</label>
+                <input type="text" class="form-input" value="Kyiv National University" placeholder="University name">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Start Year</label>
+                <input type="text" class="form-input" value="2020" placeholder="YYYY">
+              </div>
+              <div class="form-group">
+                <label class="form-label">End Year</label>
+                <input type="text" class="form-input" value="2024" placeholder="YYYY or Present">
+              </div>
+            </div>
+          </div>
+
+          <!-- Section 4: Skills -->
+          <div id="skills" class="card" style="padding: 28px; margin-bottom: 16px;">
+            <div class="cvb-section-header">
+              <h3>Skills</h3>
+            </div>
+            <div class="cvb-skills-list">
+              <span class="cvb-skill-tag">Figma <span class="cvb-skill-remove">&times;</span></span>
+              <span class="cvb-skill-tag">Adobe XD <span class="cvb-skill-remove">&times;</span></span>
+              <span class="cvb-skill-tag">Wireframing <span class="cvb-skill-remove">&times;</span></span>
+              <span class="cvb-skill-tag">Prototyping <span class="cvb-skill-remove">&times;</span></span>
+              <span class="cvb-skill-tag">User Research <span class="cvb-skill-remove">&times;</span></span>
+              <span class="cvb-skill-tag">HTML/CSS <span class="cvb-skill-remove">&times;</span></span>
+              <span class="cvb-skill-tag">Design Systems <span class="cvb-skill-remove">&times;</span></span>
+              <span class="cvb-skill-tag">Typography <span class="cvb-skill-remove">&times;</span></span>
+            </div>
+            <div class="cvb-skill-input-row">
+              <input type="text" class="form-input" placeholder="Add a skill...">
+              <button class="cvb-ai-generate-btn">
+                <span>&#x2728;</span> Suggest skills
+              </button>
+            </div>
+            <!-- AI Suggestion -->
+            <div class="cvb-ai-suggestion">
+              <span class="cvb-ai-suggestion-icon">&#x2728;</span>
+              <div>
+                <strong>AI suggests adding:</strong> Usability Testing, Information Architecture, Responsive Design, Accessibility (WCAG), Sketch, InVision
+              </div>
+            </div>
+          </div>
+
+          <!-- Section 5: About Me -->
+          <div id="about-me" class="card" style="padding: 28px; margin-bottom: 16px;">
+            <div class="cvb-section-header">
+              <h3>About Me</h3>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Professional Summary</label>
+              <textarea class="form-textarea" placeholder="Write a brief professional summary about yourself...">Passionate junior UX/UI designer with a strong foundation in user-centered design principles and modern design tools. Experienced in creating wireframes, prototypes, and high-fidelity mockups using Figma. Eager to contribute to a collaborative team environment and grow as a design professional.</textarea>
+            </div>
+            <div class="cvb-ai-suggestion">
+              <span class="cvb-ai-suggestion-icon">&#x2728;</span>
+              <div>
+                <strong>AI tip:</strong> Your summary is good! Consider adding specific metrics or achievements to make it stand out more.
+              </div>
+            </div>
+            <button class="cvb-ai-generate-btn" style="margin-top: 12px;">
+              <span>&#x2728;</span> Generate with AI
+            </button>
+          </div>
+
+          <!-- Actions Bar -->
+          <div class="builder-actions">
+            <a href="#" class="btn btn-outline-dark">
+              &#x1F441; Preview CV
+            </a>
+            <a href="#ai-review" class="btn btn-dark">
+              Save &amp; Get AI Review
+              <span class="btn-arrow">&#x2192;</span>
+            </a>
+          </div>
+
+          <!-- ========================================= -->
+          <!-- AI REVIEW SECTION (visible for prototype) -->
+          <!-- ========================================= -->
+          <div id="ai-review" style="margin-top: 40px;">
+
+            <!-- AI Review Header -->
+            <div class="ai-card">
+              <h2 class="ai-analysis-title">AI Resume Review</h2>
+              <p class="ai-analysis-subtitle">Your resume has been analyzed for ATS compatibility</p>
+              <p class="ai-analysis-meta">Format checked &middot; Keywords analyzed &middot; Content quality assessed &middot; Improvements identified</p>
+            </div>
+
+            <!-- Overall Score + Progress Bars -->
+            <div class="ai-card">
+              <div class="ai-compat-label">Resume quality score</div>
+              <div class="ai-compat-row">
+                <!-- Circle Score -->
+                <div class="ai-compat-circle" style="background: conic-gradient(var(--accent) 0% 78%, var(--gray-200) 78% 100%);">
+                  <div class="ai-compat-circle-inner">78%</div>
+                </div>
+                <!-- Progress Bars -->
+                <div class="ai-compat-bars">
+                  <div class="ai-bar-item">
+                    <div class="ai-bar-header">
+                      <span class="ai-bar-name">ATS Compatibility</span>
+                      <span class="ai-bar-value">85%</span>
+                    </div>
+                    <div class="ai-bar-track">
+                      <div class="ai-bar-fill green" style="width: 85%;"></div>
+                    </div>
+                  </div>
+                  <div class="ai-bar-item">
+                    <div class="ai-bar-header">
+                      <span class="ai-bar-name">Content Quality</span>
+                      <span class="ai-bar-value">72%</span>
+                    </div>
+                    <div class="ai-bar-track">
+                      <div class="ai-bar-fill green" style="width: 72%;"></div>
+                    </div>
+                  </div>
+                  <div class="ai-bar-item">
+                    <div class="ai-bar-header">
+                      <span class="ai-bar-name">Keywords Relevance</span>
+                      <span class="ai-bar-value">68%</span>
+                    </div>
+                    <div class="ai-bar-track">
+                      <div class="ai-bar-fill yellow" style="width: 68%;"></div>
+                    </div>
+                  </div>
+                  <div class="ai-bar-item">
+                    <div class="ai-bar-header">
+                      <span class="ai-bar-name">Formatting &amp; Structure</span>
+                      <span class="ai-bar-value">88%</span>
+                    </div>
+                    <div class="ai-bar-track">
+                      <div class="ai-bar-fill green" style="width: 88%;"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Verdict -->
+              <div class="ai-verdict">
+                <h4>Verdict</h4>
+                <p>Your resume has a solid structure and good ATS compatibility. The professional summary is well-written and your skills section covers key areas. However, work experience descriptions could benefit from more quantifiable achievements, and some important keywords for UX/UI roles are missing. Education section needs additional details about relevant coursework.</p>
+              </div>
+            </div>
+
+            <!-- What to Improve -->
+            <div class="ai-card">
+              <div class="ai-match-label">What to improve</div>
+              <div class="ai-match-list">
+                <div class="ai-match-item green">
+                  <h4>Strong professional summary</h4>
+                  <p>Your summary effectively communicates your experience level, key skills, and career goals. It's concise and ATS-friendly.</p>
+                </div>
+                <div class="ai-match-item green">
+                  <h4>Good skills section coverage</h4>
+                  <p>Your skills list includes relevant design tools and methodologies. The tag-based format is easy for ATS systems to parse.</p>
+                </div>
+                <div class="ai-match-item yellow">
+                  <h4>Work experience could use more metrics</h4>
+                  <p>Add specific numbers and outcomes. Instead of "improved user engagement," try "increased user engagement by 25% over 3 months."</p>
+                </div>
+                <div class="ai-match-item red">
+                  <h4>Missing keywords for target role</h4>
+                  <p>Consider adding: "usability testing," "A/B testing," "design thinking," "stakeholder management," "agile methodology" — commonly required in UX/UI job descriptions.</p>
+                </div>
+                <div class="ai-match-item red">
+                  <h4>Education section needs more detail</h4>
+                  <p>Add relevant coursework, GPA (if strong), thesis topic, or academic projects that demonstrate your design skills and methodology knowledge.</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class='logo' href='/'>
+            <div class="logo-icon">W</div>
+            WorkHard
+          </a>
+          <p>Your AI-powered platform for finding the perfect job. Build ATS-friendly resumes, check vacancy compatibility, and stay updated.</p>
+        </div>
+        <div class="footer-links">
+          <h4>For Candidates</h4>
+          <a href="#">Vacancies</a>
+          <a href='/resume'>Create Resume</a>
+          <a href="#">AI CV Check</a>
+          <a href="#">Career Tips</a>
+        </div>
+        <div class="footer-links">
+          <h4>For Employers</h4>
+          <a href="#">Post a Vacancy</a>
+          <a href='/employer'>Dashboard</a>
+          <a href="#">Pricing</a>
+        </div>
+        <div class="footer-links">
+          <h4>Company</h4>
+          <a href="#">About Us</a>
+          <a href="#">Contact</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 WorkHard. All rights reserved.</span>
+        <div class="footer-social">
+          <a href="#" title="LinkedIn">in</a>
+          <a href="#" title="Twitter">X</a>
+          <a href="#" title="Instagram">ig</a>
+          <a href="#" title="Facebook">fb</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

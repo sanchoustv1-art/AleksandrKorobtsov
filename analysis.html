@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Analysis — Junior UX/UI Designer — WorkHard</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="container">
+      <a class='logo' href='/'>
+        <div class="logo-icon">W</div>
+        WorkHard
+      </a>
+      <nav class="nav">
+        <a href='/'>Recommendations</a>
+        <a href='/resume'>Resume</a>
+        <a href="#" class="nav-dropdown">About us</a>
+      </nav>
+      <div class="header-actions">
+        <div class="header-icon">&#x2661;</div>
+        <div class="header-icon">&#x1F514;</div>
+        <a class='header-avatar' href='/account'>OK</a>
+      </div>
+      <button class="mobile-menu-btn" aria-label="Меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== TOP ACTION BAR ===== -->
+  <div class="vd-topbar">
+    <div class="container">
+      <div class="vd-topbar-inner">
+        <a class='vd-back-link' href='/search'>
+          <span class="vd-back-arrow">&#x2190;</span>
+          To search
+        </a>
+        <div class="vd-topbar-actions">
+          <a class='btn btn-dark' href='/vacancy'>
+            Respond
+            <span class="btn-arrow">&#x2192;</span>
+          </a>
+          <a href="#" class="btn btn-outline-dark">Verified CV compatibility</a>
+          <div class="bookmark-icon">&#x2661;</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== CONTENT ===== -->
+  <section class="section" style="padding-top: 24px;">
+    <div class="container">
+
+      <!-- BLOCK 1: Vacancy Header -->
+      <div class="ai-card">
+        <h1 class="ai-vacancy-title">Junior UX/UI Designer</h1>
+        <div class="ai-vacancy-tags">
+          <span class="tag">Bonus/Awards</span>
+          <span class="tag">Tuition compensation</span>
+          <span class="tag">Corporate events</span>
+          <span class="tag">Salary review</span>
+        </div>
+        <div class="ai-vacancy-salary">
+          <span class="ai-salary-label">Sale</span>
+          <span class="ai-salary-value">500$ — 800$</span>
+        </div>
+      </div>
+
+      <!-- BLOCK 2: AI Job Analysis -->
+      <div class="ai-card">
+        <h2 class="ai-analysis-title">AI Job Analysis</h2>
+        <p class="ai-analysis-subtitle">Analysis complete — resume has been reviewed</p>
+        <p class="ai-analysis-meta">Resume matched against requirements &middot; Gaps identified &middot; Recommendations provided</p>
+      </div>
+
+      <!-- BLOCK 3: Resume Compatibility -->
+      <div class="ai-card">
+        <div class="ai-compat-label">Resume compatibility with job</div>
+
+        <div class="ai-compat-row">
+          <!-- Left: Circle -->
+          <div class="ai-compat-circle">
+            <div class="ai-compat-circle-inner">76%</div>
+          </div>
+
+          <!-- Right: Progress Bars -->
+          <div class="ai-compat-bars">
+            <div class="ai-bar-item">
+              <div class="ai-bar-header">
+                <span class="ai-bar-name">Figma &amp; tools</span>
+                <span class="ai-bar-value">94%</span>
+              </div>
+              <div class="ai-bar-track">
+                <div class="ai-bar-fill green" style="width: 94%;"></div>
+              </div>
+            </div>
+            <div class="ai-bar-item">
+              <div class="ai-bar-header">
+                <span class="ai-bar-name">UX principles &amp; wireframes</span>
+                <span class="ai-bar-value">74%</span>
+              </div>
+              <div class="ai-bar-track">
+                <div class="ai-bar-fill green" style="width: 74%;"></div>
+              </div>
+            </div>
+            <div class="ai-bar-item">
+              <div class="ai-bar-header">
+                <span class="ai-bar-name">Portfolio &amp; commercial projects</span>
+                <span class="ai-bar-value">58%</span>
+              </div>
+              <div class="ai-bar-track">
+                <div class="ai-bar-fill yellow" style="width: 58%;"></div>
+              </div>
+            </div>
+            <div class="ai-bar-item">
+              <div class="ai-bar-header">
+                <span class="ai-bar-name">Teamwork &amp; soft skills</span>
+                <span class="ai-bar-value">77%</span>
+              </div>
+              <div class="ai-bar-track">
+                <div class="ai-bar-fill green" style="width: 77%;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Verdict -->
+        <div class="ai-verdict">
+          <h4>Verdict</h4>
+          <p>Your resume shows solid foundational knowledge in UX/UI design tools and principles. Strong Figma proficiency is a significant advantage. However, the lack of commercial portfolio projects and limited evidence of teamwork experience may be concerns for employers. Consider adding case studies and collaborative project examples to strengthen your application.</p>
+        </div>
+      </div>
+
+      <!-- BLOCK 4: What Matched — and What Doesn't -->
+      <div class="ai-card">
+        <div class="ai-match-label">What matched — and what doesn't</div>
+        <div class="ai-match-list">
+          <div class="ai-match-item green">
+            <h4>Figma — basic and intermediate skills confirmed</h4>
+            <p>Your resume highlights experience with Figma for wireframing, prototyping, and UI design. This aligns well with the job's requirement for Figma proficiency.</p>
+          </div>
+          <div class="ai-match-item green">
+            <h4>Understanding of UX/UI principles</h4>
+            <p>Your coursework and projects demonstrate a solid grasp of core UX/UI principles, including user-centered design and accessibility standards.</p>
+          </div>
+          <div class="ai-match-item yellow">
+            <h4>Teamwork — mentioned, but not elaborated</h4>
+            <p>Your resume mentions collaboration but lacks specific examples of working in cross-functional teams or using tools like Jira, Slack, or Confluence.</p>
+          </div>
+          <div class="ai-match-item red">
+            <h4>No commercial projects in portfolio</h4>
+            <p>The job requires examples of real-world design work. Your portfolio currently includes only academic and personal projects with no commercial experience.</p>
+          </div>
+          <div class="ai-match-item red">
+            <h4>No examples of handling feedback</h4>
+            <p>Employers look for evidence of iterating on designs based on stakeholder or user feedback. Your resume does not mention any feedback-driven design process.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- BLOCK 5: Recommendations Before Applying -->
+      <div class="ai-card">
+        <div class="ai-match-label">Recommendations before applying</div>
+        <div class="ai-rec-list">
+          <div class="ai-rec-item">
+            <h4>Add a portfolio — even 2 academic projects count</h4>
+            <p>Recruiters want to see your design process. Even student or personal projects with clear case studies can demonstrate your ability to solve real problems.</p>
+          </div>
+          <div class="ai-rec-item">
+            <h4>Rewrite your experience with a focus on outcomes</h4>
+            <p>Instead of listing tasks, highlight results. For example: "Redesigned onboarding flow, reducing drop-off by 18%" is stronger than "Worked on onboarding screens."</p>
+          </div>
+          <div class="ai-rec-item">
+            <h4>Prepare a story about working with feedback</h4>
+            <p>Think of a time you received design critique and improved your work. Be ready to share this in interviews — it shows growth and collaboration skills.</p>
+          </div>
+          <div class="ai-rec-item">
+            <h4>Write a short cover letter — 3 to 4 sentences</h4>
+            <p>A brief, genuine cover letter that connects your motivation with the company's mission can set you apart from other junior applicants.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- BLOCK 6: What to Study for This Role -->
+      <div class="ai-card">
+        <div class="ai-match-label">What to study for this role</div>
+        <div class="ai-study-grid">
+          <div class="ai-study-item">
+            <div class="ai-study-header">
+              <h4>Figma Advanced</h4>
+              <span class="ai-study-badge priority">Priority</span>
+            </div>
+            <p>Components, Variants, Auto Layout, Dev Mode — essential for any junior role. Practice building reusable UI kits.</p>
+            <div class="ai-study-tags">
+              <a href="#" class="ai-study-tag">Documentation</a>
+              <a href="#" class="ai-study-tag">Figma YouTube</a>
+              <a href="#" class="ai-study-tag">Coursera</a>
+            </div>
+          </div>
+          <div class="ai-study-item">
+            <div class="ai-study-header">
+              <h4>User Flows &amp; Wireframes</h4>
+              <span class="ai-study-badge priority">Priority</span>
+            </div>
+            <p>How to map out user scenarios, create low-fi wireframes, and validate flows before jumping into high-fidelity design.</p>
+            <div class="ai-study-tags">
+              <a href="#" class="ai-study-tag">NNG Guide</a>
+              <a href="#" class="ai-study-tag">IxD Foundation</a>
+            </div>
+          </div>
+          <div class="ai-study-item">
+            <div class="ai-study-header">
+              <h4>UI Basics: type, grid, color</h4>
+              <span class="ai-study-badge nice">Nice to have</span>
+            </div>
+            <p>Readability principles, WCAG contrast standards, 8px grid, typographic hierarchy — foundational skills for polished interfaces.</p>
+            <div class="ai-study-tags">
+              <a href="#" class="ai-study-tag">Refactoring UI</a>
+              <a href="#" class="ai-study-tag">Material Design 3</a>
+            </div>
+          </div>
+          <div class="ai-study-item">
+            <div class="ai-study-header">
+              <h4>Design Systems &amp; Handoff</h4>
+              <span class="ai-study-badge nice">Nice to have</span>
+            </div>
+            <p>How to hand designs off to developers, document components, and maintain consistency across products using design system tools.</p>
+            <div class="ai-study-tags">
+              <a href="#" class="ai-study-tag">Zero Height Blog</a>
+              <a href="#" class="ai-study-tag">Atomic Design</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BLOCK 7: Full Vacancy Card -->
+      <div class="vd-card">
+
+        <!-- Header: Title + Description + Logo -->
+        <div class="vd-header-row">
+          <div class="vd-header-text">
+            <h1 class="vd-title">Junior UX/UI Designer</h1>
+            <p class="vd-description">We are looking for a motivated Junior UX/UI Designer to join our product team. You will work closely with senior designers and developers to create user-centered interfaces for our web and mobile applications. This is a great opportunity for someone who is passionate about design and eager to grow in a supportive environment.</p>
+          </div>
+          <div class="vd-header-logo">logo</div>
+        </div>
+
+        <!-- Salary -->
+        <div class="vd-salary-row">
+          <span class="vd-salary-label">Salary</span>
+          <span class="vd-salary-value">500$ — 800$</span>
+        </div>
+
+        <!-- Three Columns: Requirements | Responsibilities | What we offer -->
+        <div class="vd-three-cols">
+          <div class="vd-col">
+            <h3>Requirements</h3>
+            <ul>
+              <li>Understanding of the basics of UX and UI design principles</li>
+              <li>Basic skills in Figma or similar design tools</li>
+              <li>Knowledge of typography, color theory, and layout fundamentals</li>
+              <li>Willingness to learn and accept constructive feedback</li>
+              <li>English level B2 or higher</li>
+            </ul>
+          </div>
+          <div class="vd-col">
+            <h3>Responsibilities</h3>
+            <ul>
+              <li>Design user interfaces for web and mobile applications</li>
+              <li>Create wireframes, prototypes, and high-fidelity mockups</li>
+              <li>Collaborate with developers and product managers</li>
+              <li>Conduct basic user research and usability testing</li>
+              <li>Maintain and contribute to the design system</li>
+            </ul>
+          </div>
+          <div class="vd-col">
+            <h3>What we offer</h3>
+            <ul>
+              <li>Flexible working hours with remote options</li>
+              <li>Mentorship from senior designers</li>
+              <li>Tuition compensation for professional courses</li>
+              <li>Regular salary reviews based on performance</li>
+              <li>20 days of paid vacation</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Benefits -->
+        <div class="vd-benefits">
+          <h3>Benefits</h3>
+          <div class="vd-benefits-tags">
+            <span class="tag">Bonus/Awards</span>
+            <span class="tag">Tuition compensation</span>
+            <span class="tag">Corporate events</span>
+            <span class="tag">Salary review</span>
+            <span class="tag">Medical insurance</span>
+            <span class="tag">Flexible hours</span>
+          </div>
+        </div>
+
+        <!-- Detailed Responsibilities -->
+        <div class="vd-details-section">
+          <h3>Responsibilities</h3>
+          <ul>
+            <li>Design and deliver high-quality UI/UX solutions for web and mobile products, ensuring consistency across platforms</li>
+            <li>Develop wireframes, user flows, prototypes, and high-fidelity mockups using Figma and other design tools</li>
+            <li>Collaborate closely with product managers, developers, and stakeholders to understand requirements and translate them into intuitive interfaces</li>
+            <li>Conduct user research, usability testing, and competitive analysis to inform design decisions</li>
+            <li>Maintain and evolve the design system to ensure scalability and brand consistency</li>
+            <li>Present design concepts to the team and incorporate feedback into iterative improvements</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Bottom Action Bar -->
+      <div class="vd-bottombar">
+        <div class="vd-bottombar-actions">
+          <a href="#" class="btn btn-outline-dark">Check CV compatibility</a>
+          <a href="#" class="btn btn-dark">
+            Respond
+            <span class="btn-arrow">&#x2192;</span>
+          </a>
+        </div>
+        <div class="vd-bottombar-meta">
+          <span>1 week ago</span>
+          <span>&middot;</span>
+          <span>Viewed 34</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class='logo' href='/'>
+            <div class="logo-icon">W</div>
+            WorkHard
+          </a>
+          <p>Your AI-powered platform for finding the perfect job. Build ATS-friendly resumes, check vacancy compatibility, and stay updated.</p>
+        </div>
+        <div class="footer-links">
+          <h4>For Candidates</h4>
+          <a href="#">Vacancies</a>
+          <a href="#">Create Resume</a>
+          <a href="#">AI CV Check</a>
+          <a href="#">Career Tips</a>
+        </div>
+        <div class="footer-links">
+          <h4>For Employers</h4>
+          <a href="#">Post a Vacancy</a>
+          <a href="#">Dashboard</a>
+          <a href="#">Pricing</a>
+        </div>
+        <div class="footer-links">
+          <h4>Company</h4>
+          <a href="#">About Us</a>
+          <a href="#">Contact</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 WorkHard. All rights reserved.</span>
+        <div class="footer-social">
+          <a href="#" title="LinkedIn">in</a>
+          <a href="#" title="Twitter">X</a>
+          <a href="#" title="Instagram">ig</a>
+          <a href="#" title="Facebook">fb</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search results — WorkHard</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="container">
+      <a class='logo' href='/'>
+        <div class="logo-icon">W</div>
+        WorkHard
+      </a>
+
+      <nav class="nav">
+        <a href='/'>Recommendations</a>
+        <a href='/resume'>Resume</a>
+        <a href="#" class="nav-dropdown">About us</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="header-icon">&#x2661;</div>
+        <div class="header-icon">&#x1F514;</div>
+        <a class='header-avatar' href='/account'>OK</a>
+      </div>
+
+      <button class="mobile-menu-btn" aria-label="Меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== SEARCH BAR (full-width) ===== -->
+  <section style="padding: 32px 0 0;">
+    <div class="container">
+      <div class="search-bar search-page-bar">
+        <button class="search-bar-select">Choose a city</button>
+        <input type="text" class="search-bar-input" placeholder="Job title, company, or keyword..." value="UX/UI Designer">
+        <button class="search-bar-btn">&#x1F50D;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SEARCH RESULTS ===== -->
+  <section class="section" style="padding-top: 24px;">
+    <div class="container">
+
+      <!-- Filter toggle (hidden checkbox for CSS-only sidebar) -->
+      <input type="checkbox" id="filter-toggle" class="filter-toggle-input">
+
+      <!-- Top bar: Results count + Sort + Filter -->
+      <div class="search-topbar">
+        <h2>Search results <span>4</span></h2>
+        <div class="search-controls">
+          <select class="sort-select">
+            <option>First new</option>
+            <option>First the old ones</option>
+            <option>Highest salary</option>
+            <option>Lowest salary</option>
+            <option>Coincidence with CV</option>
+          </select>
+          <label for="filter-toggle" class="filter-btn">
+            <span class="filter-icon">&#x2699;</span>
+            Filter
+          </label>
+        </div>
+      </div>
+
+      <!-- Filter Sidebar Overlay -->
+      <label for="filter-toggle" class="filter-overlay"></label>
+
+      <!-- Filter Sidebar Panel -->
+      <div class="filter-panel">
+        <div class="filter-panel-header">
+          <h3>Filter</h3>
+          <label for="filter-toggle" class="filter-close">&times;</label>
+        </div>
+
+        <div class="filter-panel-deco"></div>
+
+        <div class="filter-panel-body">
+          <div class="filter-checkboxes">
+            <label class="filter-checkbox">
+              <input type="checkbox">
+              <span class="filter-checkmark"></span>
+              Viewed
+            </label>
+            <label class="filter-checkbox">
+              <input type="checkbox">
+              <span class="filter-checkmark"></span>
+              AI checked
+            </label>
+            <label class="filter-checkbox">
+              <input type="checkbox">
+              <span class="filter-checkmark"></span>
+              For people with disabilities
+            </label>
+            <label class="filter-checkbox">
+              <input type="checkbox" checked>
+              <span class="filter-checkmark"></span>
+              Recommendations
+            </label>
+            <label class="filter-checkbox">
+              <input type="checkbox">
+              <span class="filter-checkmark"></span>
+              Remote work
+            </label>
+            <label class="filter-checkbox">
+              <input type="checkbox">
+              <span class="filter-checkmark"></span>
+              Jobs for veterans
+            </label>
+            <label class="filter-checkbox">
+              <input type="checkbox">
+              <span class="filter-checkmark"></span>
+              Reviews without a summary
+            </label>
+            <label class="filter-checkbox">
+              <input type="checkbox">
+              <span class="filter-checkmark"></span>
+              Coincidence with CV
+            </label>
+          </div>
+
+          <div class="filter-salary">
+            <h4>Salary</h4>
+            <div class="filter-currency-toggle">
+              <label class="currency-option">
+                <input type="radio" name="currency" checked>
+                <span>UAH</span>
+              </label>
+              <label class="currency-option">
+                <input type="radio" name="currency">
+                <span>$</span>
+              </label>
+            </div>
+            <div class="filter-salary-inputs">
+              <input type="text" class="form-input" placeholder="From">
+              <span class="filter-salary-dash">—</span>
+              <input type="text" class="form-input" placeholder="To">
+            </div>
+          </div>
+
+          <button class="btn btn-dark btn-block" style="margin-top: 24px;">
+            Apply filters
+            <span class="btn-arrow">&#x2192;</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Vacancy Cards List -->
+      <div class="search-vacancy-list">
+
+        <!-- Card 1 — AI Compatibility Analysis -->
+        <div class="search-vcard">
+          <div class="search-vcard-bookmark">
+            <div class="bookmark-icon">&#x2661;</div>
+          </div>
+          <div class="search-vcard-header">
+            <h3><a href='/vacancy'>Junior UX/UI Designer</a></h3>
+          </div>
+          <div class="search-vcard-salary">500$ — 800$</div>
+
+          <!-- AI Compatibility block -->
+          <a class='compat-analysis' href='/analysis'>
+            <div class="compat-content">
+              <div class="compat-label">Compatibility analysis</div>
+              <div class="compat-main">
+                <div class="compat-circle">
+                  <div class="compat-circle-inner">76%</div>
+                </div>
+                <div class="compat-circle-text">
+                  <strong>High compatibility</strong>
+                  <span>Based on your resume</span>
+                </div>
+              </div>
+              <div class="compat-skills">
+                <div class="compat-skill">
+                  <span class="compat-dot green"></span>
+                  understanding of the basics of UX and UI
+                </div>
+                <div class="compat-skill">
+                  <span class="compat-dot green"></span>
+                  willingness to learn and accept feedback
+                </div>
+                <div class="compat-skill">
+                  <span class="compat-dot yellow"></span>
+                  attention to detail and good taste
+                </div>
+                <div class="compat-skill">
+                  <span class="compat-dot red"></span>
+                  basic skills in Figma
+                </div>
+              </div>
+            </div>
+            <div class="search-vcard-logo">logo</div>
+          </a>
+
+          <div class="search-vcard-tags">
+            <span class="tag">Bonus/Awards</span>
+            <span class="tag">Tuition compensation</span>
+            <span class="tag">Corporate events</span>
+            <span class="tag">Salary review</span>
+          </div>
+          <div class="search-vcard-actions">
+            <a class='btn btn-dark' href='/vacancy'>
+              Respond
+              <span class="btn-arrow">&#x2192;</span>
+            </a>
+            <a class='btn btn-outline-dark' href='/analysis'>Verified CV compatibility</a>
+          </div>
+          <div class="search-vcard-footer">
+            <div class="search-vcard-meta">
+              <span>1 week ago</span>
+              <span>Viewed 34</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="search-vcard">
+          <div class="search-vcard-bookmark">
+            <div class="bookmark-icon">&#x2661;</div>
+          </div>
+          <div class="search-vcard-header">
+            <h3><a href='/vacancy'>Middle UX/UI Designer</a></h3>
+          </div>
+          <div class="search-vcard-salary">1200$ — 2000$</div>
+          <div class="search-vcard-req-row">
+            <div class="search-vcard-requirements">
+              <span>2+ years of product design experience</span>
+              <span class="dot-sep">&middot;</span>
+              <span>strong portfolio with case studies</span>
+              <span class="dot-sep">&middot;</span>
+              <span>proficiency in Figma and prototyping tools</span>
+              <span class="dot-sep">&middot;</span>
+              <span>understanding of design systems</span>
+            </div>
+            <div class="search-vcard-logo">logo</div>
+          </div>
+          <div class="search-vcard-tags">
+            <span class="tag">Remote</span>
+            <span class="tag">Medical insurance</span>
+            <span class="tag">Flexible hours</span>
+            <span class="tag">Salary review</span>
+          </div>
+          <div class="search-vcard-actions">
+            <a class='btn btn-dark' href='/vacancy'>
+              Respond
+              <span class="btn-arrow">&#x2192;</span>
+            </a>
+            <a href="#" class="btn btn-outline-dark">Check CV compatibility</a>
+          </div>
+          <div class="search-vcard-footer">
+            <div class="search-vcard-meta">
+              <span>3 days ago</span>
+              <span>Viewed 67</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="search-vcard">
+          <div class="search-vcard-bookmark">
+            <div class="bookmark-icon">&#x2661;</div>
+          </div>
+          <div class="search-vcard-header">
+            <h3><a href='/vacancy'>Senior Product Designer</a></h3>
+          </div>
+          <div class="search-vcard-salary">3000$ — 4500$</div>
+          <div class="search-vcard-req-row">
+            <div class="search-vcard-requirements">
+              <span>5+ years in product design</span>
+              <span class="dot-sep">&middot;</span>
+              <span>experience leading design teams</span>
+              <span class="dot-sep">&middot;</span>
+              <span>ability to drive design strategy</span>
+              <span class="dot-sep">&middot;</span>
+              <span>deep UX research skills</span>
+            </div>
+            <div class="search-vcard-logo">logo</div>
+          </div>
+          <div class="search-vcard-tags">
+            <span class="tag">Stock options</span>
+            <span class="tag">Team lead</span>
+            <span class="tag">Conference budget</span>
+          </div>
+          <div class="search-vcard-actions">
+            <a class='btn btn-dark' href='/vacancy'>
+              Respond
+              <span class="btn-arrow">&#x2192;</span>
+            </a>
+            <a href="#" class="btn btn-outline-dark">Check CV compatibility</a>
+          </div>
+          <div class="search-vcard-footer">
+            <div class="search-vcard-meta">
+              <span>5 days ago</span>
+              <span>Viewed 112</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="search-vcard">
+          <div class="search-vcard-bookmark">
+            <div class="bookmark-icon">&#x2661;</div>
+          </div>
+          <div class="search-vcard-header">
+            <h3><a href='/vacancy'>Trainee UI/UX Designer (English B2+)</a></h3>
+          </div>
+          <div class="search-vcard-salary">300$ — 500$</div>
+          <div class="search-vcard-req-row">
+            <div class="search-vcard-requirements">
+              <span>basic knowledge of design principles</span>
+              <span class="dot-sep">&middot;</span>
+              <span>English B2 or higher</span>
+              <span class="dot-sep">&middot;</span>
+              <span>eagerness to learn and grow</span>
+              <span class="dot-sep">&middot;</span>
+              <span>portfolio or test task</span>
+            </div>
+            <div class="search-vcard-logo">logo</div>
+          </div>
+          <div class="search-vcard-tags">
+            <span class="tag">Mentorship</span>
+            <span class="tag">Tuition compensation</span>
+            <span class="tag">Flexible hours</span>
+            <span class="tag">Corporate events</span>
+          </div>
+          <div class="search-vcard-actions">
+            <a class='btn btn-dark' href='/vacancy'>
+              Respond
+              <span class="btn-arrow">&#x2192;</span>
+            </a>
+            <a href="#" class="btn btn-outline-dark">Check CV compatibility</a>
+          </div>
+          <div class="search-vcard-footer">
+            <div class="search-vcard-meta">
+              <span>1 week ago</span>
+              <span>Viewed 21</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class='logo' href='/'>
+            <div class="logo-icon">W</div>
+            WorkHard
+          </a>
+          <p>Your AI-powered platform for finding the perfect job. Build ATS-friendly resumes, check vacancy compatibility, and stay updated.</p>
+        </div>
+        <div class="footer-links">
+          <h4>For Candidates</h4>
+          <a href="#">Vacancies</a>
+          <a href="#">Create Resume</a>
+          <a href="#">AI CV Check</a>
+          <a href="#">Career Tips</a>
+        </div>
+        <div class="footer-links">
+          <h4>For Employers</h4>
+          <a href="#">Post a Vacancy</a>
+          <a href="#">Dashboard</a>
+          <a href="#">Pricing</a>
+        </div>
+        <div class="footer-links">
+          <h4>Company</h4>
+          <a href="#">About Us</a>
+          <a href="#">Contact</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 WorkHard. All rights reserved.</span>
+        <div class="footer-social">
+          <a href="#" title="LinkedIn">in</a>
+          <a href="#" title="Twitter">X</a>
+          <a href="#" title="Instagram">ig</a>
+          <a href="#" title="Facebook">fb</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

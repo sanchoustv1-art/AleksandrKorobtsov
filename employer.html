@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employer Dashboard — WorkHard</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="container">
+      <a class='logo' href='/'>
+        <div class="logo-icon">W</div>
+        WorkHard
+      </a>
+      <nav class="nav">
+        <a href='/'>Recommendations</a>
+        <a href='/resume'>Resume</a>
+        <a href="#" class="nav-dropdown">About us</a>
+      </nav>
+      <div class="header-actions">
+        <div class="header-icon">&#x2661;</div>
+        <div class="header-icon">&#x1F514;</div>
+        <a class='header-avatar' href='/account'>OK</a>
+      </div>
+      <button class="mobile-menu-btn" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== VACANCY POPUPS (CSS-only, one per vacancy) ===== -->
+
+  <!-- Popup 1: Junior UX/UI Designer -->
+  <input type="checkbox" id="popup-v1" class="popup-toggle-input">
+  <label for="popup-v1" class="popup-overlay"></label>
+  <div class="popup-modal">
+    <label for="popup-v1" class="popup-close">&times;</label>
+    <div class="popup-body">
+      <h2 class="popup-title">Is this vacancy still relevant?</h2>
+      <p class="popup-subtitle">You have new applications. Let us know whether you're still looking for a candidate or if the position has been filled.</p>
+      <div class="popup-vacancy-card">
+        <h3>Junior UX/UI Designer</h3>
+        <div class="popup-vacancy-salary">
+          <span class="popup-salary-label">Salary</span>
+          <span class="popup-salary-value">500$ — 800$</span>
+        </div>
+        <ul class="popup-vacancy-reqs">
+          <li>Understanding of the basics of UX and UI design principles</li>
+          <li>Basic skills in Figma or similar design tools</li>
+          <li>Knowledge of typography, color theory, and layout fundamentals</li>
+          <li>Willingness to learn and accept constructive feedback</li>
+          <li>English level B2 or higher</li>
+        </ul>
+        <div class="popup-vacancy-tags">
+          <span class="tag">Bonus/Awards</span>
+          <span class="tag">Tuition compensation</span>
+          <span class="tag">Corporate events</span>
+          <span class="tag">Salary review</span>
+        </div>
+        <div class="popup-vacancy-footer">
+          <span>1 week ago</span>
+          <span>&middot;</span>
+          <span>Viewed 34</span>
+        </div>
+      </div>
+      <div class="popup-actions">
+        <label for="popup-v1" class="btn btn-dark popup-btn">Found a candidate</label>
+        <label for="popup-v1" class="btn btn-accent popup-btn">In search of a candidate</label>
+      </div>
+    </div>
+  </div>
+
+  <!-- Popup 2: Middle Frontend Developer -->
+  <input type="checkbox" id="popup-v2" class="popup-toggle-input">
+  <label for="popup-v2" class="popup-overlay"></label>
+  <div class="popup-modal">
+    <label for="popup-v2" class="popup-close">&times;</label>
+    <div class="popup-body">
+      <h2 class="popup-title">Is this vacancy still relevant?</h2>
+      <p class="popup-subtitle">You have new applications. Let us know whether you're still looking for a candidate or if the position has been filled.</p>
+      <div class="popup-vacancy-card">
+        <h3>Middle Frontend Developer (React)</h3>
+        <div class="popup-vacancy-salary">
+          <span class="popup-salary-label">Salary</span>
+          <span class="popup-salary-value">1500$ — 2500$</span>
+        </div>
+        <ul class="popup-vacancy-reqs">
+          <li>2+ years of experience with React and TypeScript</li>
+          <li>Strong knowledge of HTML, CSS, and JavaScript</li>
+          <li>Experience with state management (Redux, MobX, or Zustand)</li>
+          <li>Familiarity with REST APIs and Git workflow</li>
+          <li>English level B2 or higher</li>
+        </ul>
+        <div class="popup-vacancy-tags">
+          <span class="tag">Remote options</span>
+          <span class="tag">Salary review</span>
+          <span class="tag">Medical insurance</span>
+        </div>
+        <div class="popup-vacancy-footer">
+          <span>3 days ago</span>
+          <span>&middot;</span>
+          <span>Viewed 156</span>
+        </div>
+      </div>
+      <div class="popup-actions">
+        <label for="popup-v2" class="btn btn-dark popup-btn">Found a candidate</label>
+        <label for="popup-v2" class="btn btn-accent popup-btn">In search of a candidate</label>
+      </div>
+    </div>
+  </div>
+
+  <!-- Popup 3: Senior Product Designer -->
+  <input type="checkbox" id="popup-v3" class="popup-toggle-input">
+  <label for="popup-v3" class="popup-overlay"></label>
+  <div class="popup-modal">
+    <label for="popup-v3" class="popup-close">&times;</label>
+    <div class="popup-body">
+      <h2 class="popup-title">Is this vacancy still relevant?</h2>
+      <p class="popup-subtitle">You have new applications. Let us know whether you're still looking for a candidate or if the position has been filled.</p>
+      <div class="popup-vacancy-card">
+        <h3>Senior Product Designer</h3>
+        <div class="popup-vacancy-salary">
+          <span class="popup-salary-label">Salary</span>
+          <span class="popup-salary-value">3000$ — 4500$</span>
+        </div>
+        <ul class="popup-vacancy-reqs">
+          <li>5+ years of product design experience</li>
+          <li>Strong portfolio with shipped products</li>
+          <li>Experience leading design teams</li>
+          <li>Proficiency in Figma and design systems</li>
+          <li>Excellent communication and presentation skills</li>
+        </ul>
+        <div class="popup-vacancy-tags">
+          <span class="tag">Flexible hours</span>
+          <span class="tag">Stock options</span>
+          <span class="tag">Conference budget</span>
+        </div>
+        <div class="popup-vacancy-footer">
+          <span>5 days ago</span>
+          <span>&middot;</span>
+          <span>Viewed 94</span>
+        </div>
+      </div>
+      <div class="popup-actions">
+        <label for="popup-v3" class="btn btn-dark popup-btn">Found a candidate</label>
+        <label for="popup-v3" class="btn btn-accent popup-btn">In search of a candidate</label>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== DASHBOARD LAYOUT ===== -->
+  <div class="dashboard-layout">
+
+    <!-- === LEFT SIDEBAR === -->
+    <aside class="sidebar">
+      <!-- Profile Summary -->
+      <div class="sidebar-profile">
+        <div class="sidebar-avatar">OK</div>
+        <div class="sidebar-name">Oleksandr Korobtsov</div>
+        <div class="sidebar-email">Employer account</div>
+      </div>
+
+      <!-- Primary Navigation -->
+      <nav class="sidebar-nav">
+        <a class='active' href='/employer'>
+          <span class="sidebar-icon">&#x1F4CA;</span>
+          Dashboard
+        </a>
+        <a href="#">
+          <span class="sidebar-icon">&#x2795;</span>
+          Post a Vacancy
+        </a>
+        <a href="#">
+          <span class="sidebar-icon">&#x1F4CB;</span>
+          My Vacancies
+        </a>
+        <a href="#">
+          <span class="sidebar-icon">&#x1F4E8;</span>
+          Applications
+        </a>
+        <a href="#">
+          <span class="sidebar-icon">&#x1F464;</span>
+          Candidates
+        </a>
+        <a href="#">
+          <span class="sidebar-icon">&#x2699;</span>
+          Settings
+        </a>
+      </nav>
+
+      <!-- Divider -->
+      <div class="sidebar-divider"></div>
+
+      <!-- Secondary Navigation -->
+      <nav class="sidebar-nav">
+        <a class='sidebar-switch' href='/account'>
+          <span class="sidebar-icon">&#x1F504;</span>
+          Switch to Candidate
+        </a>
+        <a href="#" class="sidebar-logout">
+          <span class="sidebar-icon">&#x2192;</span>
+          Log Out
+        </a>
+      </nav>
+    </aside>
+
+    <!-- === MAIN CONTENT === -->
+    <main class="dashboard-content">
+
+      <!-- Section 1: Welcome Banner -->
+      <div class="employer-welcome card">
+        <div class="employer-welcome-text">
+          <h1>Welcome back, Oleksandr</h1>
+          <p>Manage your vacancies, review applications, and find the best candidates for your team.</p>
+          <a href="#" class="btn btn-dark" style="margin-top: 16px;">
+            Post a Vacancy
+            <span class="btn-arrow">&#x2192;</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Section 2: Stats -->
+      <div class="employer-stats">
+        <div class="employer-stat-card card">
+          <div class="employer-stat-icon" style="background: #DCFCE7; color: var(--success);">&#x1F4CB;</div>
+          <div class="employer-stat-info">
+            <span class="employer-stat-value">3</span>
+            <span class="employer-stat-label">Active Vacancies</span>
+          </div>
+        </div>
+        <div class="employer-stat-card card">
+          <div class="employer-stat-icon" style="background: #DBEAFE; color: #3B82F6;">&#x1F4E8;</div>
+          <div class="employer-stat-info">
+            <span class="employer-stat-value">12</span>
+            <span class="employer-stat-label">New Applications</span>
+          </div>
+        </div>
+        <div class="employer-stat-card card">
+          <div class="employer-stat-icon" style="background: #FFF7ED; color: var(--accent);">&#x1F464;</div>
+          <div class="employer-stat-info">
+            <span class="employer-stat-value">47</span>
+            <span class="employer-stat-label">Total Candidates</span>
+          </div>
+        </div>
+        <div class="employer-stat-card card">
+          <div class="employer-stat-icon" style="background: #F3E8FF; color: #8B5CF6;">&#x1F441;</div>
+          <div class="employer-stat-info">
+            <span class="employer-stat-value">284</span>
+            <span class="employer-stat-label">Vacancy Views</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 3: Active Vacancies -->
+      <div class="section-header" style="margin-top: 32px;">
+        <h2>Active Vacancies</h2>
+        <a href="#" class="see-all-link">See all &#x2192;</a>
+      </div>
+      <div class="employer-vacancy-list">
+        <!-- Vacancy 1 (clickable → popup) -->
+        <label for="popup-v1" class="employer-vacancy-item card employer-vacancy-clickable">
+          <div class="employer-vacancy-header">
+            <div class="employer-vacancy-info">
+              <h3>Junior UX/UI Designer</h3>
+              <div class="employer-vacancy-meta">
+                <span>&#x1F4CD; Remote</span>
+                <span>&middot;</span>
+                <span>Posted 1 week ago</span>
+              </div>
+            </div>
+            <span class="employer-vacancy-status active">Active</span>
+          </div>
+          <div class="employer-vacancy-stats">
+            <div class="employer-vacancy-stat">
+              <span class="employer-vacancy-stat-value">8</span>
+              <span class="employer-vacancy-stat-label">Applications</span>
+            </div>
+            <div class="employer-vacancy-stat">
+              <span class="employer-vacancy-stat-value">34</span>
+              <span class="employer-vacancy-stat-label">Views</span>
+            </div>
+            <div class="employer-vacancy-stat">
+              <span class="employer-vacancy-stat-value">500$ — 800$</span>
+              <span class="employer-vacancy-stat-label">Salary</span>
+            </div>
+          </div>
+        </label>
+        <!-- Vacancy 2 (clickable → popup) -->
+        <label for="popup-v2" class="employer-vacancy-item card employer-vacancy-clickable">
+          <div class="employer-vacancy-header">
+            <div class="employer-vacancy-info">
+              <h3>Middle Frontend Developer (React)</h3>
+              <div class="employer-vacancy-meta">
+                <span>&#x1F4CD; Kyiv, Ukraine</span>
+                <span>&middot;</span>
+                <span>Posted 3 days ago</span>
+              </div>
+            </div>
+            <span class="employer-vacancy-status active">Active</span>
+          </div>
+          <div class="employer-vacancy-stats">
+            <div class="employer-vacancy-stat">
+              <span class="employer-vacancy-stat-value">3</span>
+              <span class="employer-vacancy-stat-label">Applications</span>
+            </div>
+            <div class="employer-vacancy-stat">
+              <span class="employer-vacancy-stat-value">156</span>
+              <span class="employer-vacancy-stat-label">Views</span>
+            </div>
+            <div class="employer-vacancy-stat">
+              <span class="employer-vacancy-stat-value">1500$ — 2500$</span>
+              <span class="employer-vacancy-stat-label">Salary</span>
+            </div>
+          </div>
+        </label>
+        <!-- Vacancy 3 (clickable → popup) -->
+        <label for="popup-v3" class="employer-vacancy-item card employer-vacancy-clickable">
+          <div class="employer-vacancy-header">
+            <div class="employer-vacancy-info">
+              <h3>Senior Product Designer</h3>
+              <div class="employer-vacancy-meta">
+                <span>&#x1F4CD; Lviv, Ukraine</span>
+                <span>&middot;</span>
+                <span>Posted 5 days ago</span>
+              </div>
+            </div>
+            <span class="employer-vacancy-status active">Active</span>
+          </div>
+          <div class="employer-vacancy-stats">
+            <div class="employer-vacancy-stat">
+              <span class="employer-vacancy-stat-value">1</span>
+              <span class="employer-vacancy-stat-label">Applications</span>
+            </div>
+            <div class="employer-vacancy-stat">
+              <span class="employer-vacancy-stat-value">94</span>
+              <span class="employer-vacancy-stat-label">Views</span>
+            </div>
+            <div class="employer-vacancy-stat">
+              <span class="employer-vacancy-stat-value">3000$ — 4500$</span>
+              <span class="employer-vacancy-stat-label">Salary</span>
+            </div>
+          </div>
+        </label>
+      </div>
+
+      <!-- Section 4: Recent Applications -->
+      <div class="section-header" style="margin-top: 32px;">
+        <h2>Recent Applications</h2>
+        <a href="#" class="see-all-link">See all &#x2192;</a>
+      </div>
+      <div class="account-activity-list">
+        <div class="account-activity-item">
+          <div class="account-activity-dot" style="background: var(--success);"></div>
+          <div class="account-activity-text">
+            <strong>Anna Petrova</strong> applied for Junior UX/UI Designer
+            <span class="account-activity-time">1 hour ago</span>
+          </div>
+          <a href="#" class="btn btn-outline-dark btn-sm">Review</a>
+        </div>
+        <div class="account-activity-item">
+          <div class="account-activity-dot" style="background: var(--success);"></div>
+          <div class="account-activity-text">
+            <strong>Dmytro Koval</strong> applied for Middle Frontend Developer (React)
+            <span class="account-activity-time">3 hours ago</span>
+          </div>
+          <a href="#" class="btn btn-outline-dark btn-sm">Review</a>
+        </div>
+        <div class="account-activity-item">
+          <div class="account-activity-dot" style="background: var(--accent);"></div>
+          <div class="account-activity-text">
+            <strong>Maria Shevchenko</strong> applied for Junior UX/UI Designer
+            <span class="account-activity-time">Yesterday</span>
+          </div>
+          <a href="#" class="btn btn-outline-dark btn-sm">Review</a>
+        </div>
+        <div class="account-activity-item">
+          <div class="account-activity-dot" style="background: var(--accent);"></div>
+          <div class="account-activity-text">
+            <strong>Ivan Bondarenko</strong> applied for Senior Product Designer
+            <span class="account-activity-time">Yesterday</span>
+          </div>
+          <a href="#" class="btn btn-outline-dark btn-sm">Review</a>
+        </div>
+        <div class="account-activity-item">
+          <div class="account-activity-dot" style="background: var(--warning);"></div>
+          <div class="account-activity-text">
+            <strong>Olena Lysenko</strong> applied for Junior UX/UI Designer
+            <span class="account-activity-time">2 days ago</span>
+          </div>
+          <a href="#" class="btn btn-outline-dark btn-sm">Review</a>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class='logo' href='/'>
+            <div class="logo-icon">W</div>
+            WorkHard
+          </a>
+          <p>Your AI-powered platform for finding the perfect job. Build ATS-friendly resumes, check vacancy compatibility, and stay updated.</p>
+        </div>
+        <div class="footer-links">
+          <h4>For Candidates</h4>
+          <a href="#">Vacancies</a>
+          <a href="#">Create Resume</a>
+          <a href="#">AI CV Check</a>
+          <a href="#">Career Tips</a>
+        </div>
+        <div class="footer-links">
+          <h4>For Employers</h4>
+          <a href="#">Post a Vacancy</a>
+          <a href="#">Dashboard</a>
+          <a href="#">Pricing</a>
+        </div>
+        <div class="footer-links">
+          <h4>Company</h4>
+          <a href="#">About Us</a>
+          <a href="#">Contact</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 WorkHard. All rights reserved.</span>
+        <div class="footer-social">
+          <a href="#" title="LinkedIn">in</a>
+          <a href="#" title="Twitter">X</a>
+          <a href="#" title="Instagram">ig</a>
+          <a href="#" title="Facebook">fb</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

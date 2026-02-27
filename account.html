@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Account — WorkHard</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="container">
+      <a class='logo' href='/'>
+        <div class="logo-icon">W</div>
+        WorkHard
+      </a>
+      <nav class="nav">
+        <a href='/'>Recommendations</a>
+        <a href='/resume'>Resume</a>
+        <a href="#" class="nav-dropdown">About us</a>
+      </nav>
+      <div class="header-actions">
+        <div class="header-icon">&#x2661;</div>
+        <div class="header-icon">&#x1F514;</div>
+        <a class='header-avatar' href='/account'>OK</a>
+      </div>
+      <button class="mobile-menu-btn" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== DASHBOARD LAYOUT ===== -->
+  <div class="dashboard-layout">
+
+    <!-- === LEFT SIDEBAR === -->
+    <aside class="sidebar">
+      <!-- Profile Summary -->
+      <div class="sidebar-profile">
+        <div class="sidebar-avatar">OK</div>
+        <div class="sidebar-name">Oleksandr Korobtsov</div>
+        <div class="sidebar-email">oleksandr@email.com</div>
+      </div>
+
+      <!-- Primary Navigation -->
+      <nav class="sidebar-nav">
+        <a class='active' href='/account'>
+          <span class="sidebar-icon">&#x1F464;</span>
+          My Account
+        </a>
+        <a href='/resume'>
+          <span class="sidebar-icon">&#x1F4C4;</span>
+          Create CV
+        </a>
+        <a href="#">
+          <span class="sidebar-icon">&#x1F4E8;</span>
+          My Applications
+        </a>
+        <a href="#">
+          <span class="sidebar-icon">&#x2661;</span>
+          Saved Vacancies
+        </a>
+        <a href='/analysis'>
+          <span class="sidebar-icon">&#x2728;</span>
+          AI Analysis
+        </a>
+        <a href="#">
+          <span class="sidebar-icon">&#x2699;</span>
+          Settings
+        </a>
+      </nav>
+
+      <!-- Divider -->
+      <div class="sidebar-divider"></div>
+
+      <!-- Secondary Navigation -->
+      <nav class="sidebar-nav">
+        <a class='sidebar-switch' href='/employer'>
+          <span class="sidebar-icon">&#x1F504;</span>
+          Switch to Employer
+        </a>
+        <a href="#" class="sidebar-logout">
+          <span class="sidebar-icon">&#x2192;</span>
+          Log Out
+        </a>
+      </nav>
+    </aside>
+
+    <!-- === MAIN CONTENT === -->
+    <main class="dashboard-content">
+
+      <!-- Section 1: Profile Header Card -->
+      <div class="account-profile-card card">
+        <div class="account-profile-top">
+          <div class="account-avatar-lg">OK</div>
+          <div class="account-profile-info">
+            <h1 class="account-name">Oleksandr Korobtsov</h1>
+            <p class="account-email">oleksandr@email.com</p>
+            <div class="account-stats-row">
+              <div class="account-stat-item">
+                <span class="account-stat-value">3</span>
+                <span class="account-stat-label">Saved vacancies</span>
+              </div>
+              <div class="account-stat-item">
+                <span class="account-stat-value">1</span>
+                <span class="account-stat-label">Application sent</span>
+              </div>
+              <div class="account-stat-item">
+                <span class="account-stat-value">Today</span>
+                <span class="account-stat-label">Last visit</span>
+              </div>
+            </div>
+          </div>
+          <a href="#" class="btn btn-outline-dark btn-sm">Edit profile</a>
+        </div>
+      </div>
+
+      <!-- Section 2: Quick Actions -->
+      <div class="section-header" style="margin-top: 32px;">
+        <h2>Quick Actions</h2>
+      </div>
+      <div class="account-quick-actions">
+        <a class='account-action-card card' href='/resume'>
+          <div class="account-action-icon" style="background: #FFF7ED;">&#x1F4C4;</div>
+          <h3>Create CV</h3>
+          <p>Build a professional ATS-friendly resume</p>
+        </a>
+        <a class='account-action-card card' href='/search'>
+          <div class="account-action-icon" style="background: #DCFCE7;">&#x1F50D;</div>
+          <h3>Browse Vacancies</h3>
+          <p>Explore the latest job openings</p>
+        </a>
+        <a class='account-action-card card' href='/analysis'>
+          <div class="account-action-icon" style="background: #DBEAFE;">&#x2728;</div>
+          <h3>AI CV Check</h3>
+          <p>Check your resume compatibility</p>
+        </a>
+      </div>
+
+      <!-- Section 3: Recent Activity -->
+      <div class="section-header" style="margin-top: 32px;">
+        <h2>Recent Activity</h2>
+        <a href="#" class="see-all-link">See all &#x2192;</a>
+      </div>
+      <div class="account-activity-list">
+        <div class="account-activity-item">
+          <div class="account-activity-dot" style="background: var(--success);"></div>
+          <div class="account-activity-text">
+            <strong>Application sent</strong> for Junior UX/UI Designer
+            <span class="account-activity-time">2 hours ago</span>
+          </div>
+        </div>
+        <div class="account-activity-item">
+          <div class="account-activity-dot" style="background: var(--accent);"></div>
+          <div class="account-activity-text">
+            <strong>AI Analysis completed</strong> for Junior UX/UI Designer
+            <span class="account-activity-time">3 hours ago</span>
+          </div>
+        </div>
+        <div class="account-activity-item">
+          <div class="account-activity-dot" style="background: var(--warning);"></div>
+          <div class="account-activity-text">
+            <strong>Saved vacancy</strong> Senior Product Designer
+            <span class="account-activity-time">Yesterday</span>
+          </div>
+        </div>
+        <div class="account-activity-item">
+          <div class="account-activity-dot" style="background: var(--warning);"></div>
+          <div class="account-activity-text">
+            <strong>Saved vacancy</strong> Middle Frontend Developer (React)
+            <span class="account-activity-time">Yesterday</span>
+          </div>
+        </div>
+        <div class="account-activity-item">
+          <div class="account-activity-dot" style="background: var(--warning);"></div>
+          <div class="account-activity-text">
+            <strong>Saved vacancy</strong> Trainee UI/UX Designer (English B2+)
+            <span class="account-activity-time">3 days ago</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 4: Saved Vacancies -->
+      <div class="section-header" style="margin-top: 32px;">
+        <h2>Saved Vacancies</h2>
+        <a href="#" class="see-all-link">See all 3 &#x2192;</a>
+      </div>
+      <div class="account-saved-grid">
+        <!-- Card 1 -->
+        <div class="vacancy-card-item">
+          <div>
+            <div class="vacancy-card-top">
+              <div></div>
+              <div class="bookmark-icon" style="color: var(--accent); border-color: var(--accent);">&#x2665;</div>
+            </div>
+            <h3><a href='/vacancy'>Trainee UI/UX Designer (English B2+)</a></h3>
+            <p class="vacancy-desc">Looking for a motivated trainee designer to join our product team.</p>
+          </div>
+          <div class="vacancy-card-bottom">
+            <div class="vacancy-card-meta">
+              <span class="vacancy-card-date">1 week ago</span>
+              <span class="vacancy-card-location">&#x1F4CD; Kyiv, Ukraine</span>
+            </div>
+            <a class='btn btn-dark btn-sm' href='/vacancy'>
+              Apply
+              <span class="btn-arrow" style="width:20px;height:20px;font-size:0.75rem;">&#x2192;</span>
+            </a>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="vacancy-card-item">
+          <div>
+            <div class="vacancy-card-top">
+              <div></div>
+              <div class="bookmark-icon" style="color: var(--accent); border-color: var(--accent);">&#x2665;</div>
+            </div>
+            <h3><a href='/vacancy'>Middle Frontend Developer (React)</a></h3>
+            <p class="vacancy-desc">Join our engineering team to build modern web applications.</p>
+          </div>
+          <div class="vacancy-card-bottom">
+            <div class="vacancy-card-meta">
+              <span class="vacancy-card-date">3 days ago</span>
+              <span class="vacancy-card-location">&#x1F4CD; Remote</span>
+            </div>
+            <a class='btn btn-dark btn-sm' href='/vacancy'>
+              Apply
+              <span class="btn-arrow" style="width:20px;height:20px;font-size:0.75rem;">&#x2192;</span>
+            </a>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="vacancy-card-item">
+          <div>
+            <div class="vacancy-card-top">
+              <div></div>
+              <div class="bookmark-icon" style="color: var(--accent); border-color: var(--accent);">&#x2665;</div>
+            </div>
+            <h3><a href='/vacancy'>Senior Product Designer</a></h3>
+            <p class="vacancy-desc">Lead design initiatives and create exceptional user experiences.</p>
+          </div>
+          <div class="vacancy-card-bottom">
+            <div class="vacancy-card-meta">
+              <span class="vacancy-card-date">5 days ago</span>
+              <span class="vacancy-card-location">&#x1F4CD; Lviv, Ukraine</span>
+            </div>
+            <a class='btn btn-dark btn-sm' href='/vacancy'>
+              Apply
+              <span class="btn-arrow" style="width:20px;height:20px;font-size:0.75rem;">&#x2192;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class='logo' href='/'>
+            <div class="logo-icon">W</div>
+            WorkHard
+          </a>
+          <p>Your AI-powered platform for finding the perfect job. Build ATS-friendly resumes, check vacancy compatibility, and stay updated.</p>
+        </div>
+        <div class="footer-links">
+          <h4>For Candidates</h4>
+          <a href="#">Vacancies</a>
+          <a href="#">Create Resume</a>
+          <a href="#">AI CV Check</a>
+          <a href="#">Career Tips</a>
+        </div>
+        <div class="footer-links">
+          <h4>For Employers</h4>
+          <a href="#">Post a Vacancy</a>
+          <a href="#">Dashboard</a>
+          <a href="#">Pricing</a>
+        </div>
+        <div class="footer-links">
+          <h4>Company</h4>
+          <a href="#">About Us</a>
+          <a href="#">Contact</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 WorkHard. All rights reserved.</span>
+        <div class="footer-social">
+          <a href="#" title="LinkedIn">in</a>
+          <a href="#" title="Twitter">X</a>
+          <a href="#" title="Instagram">ig</a>
+          <a href="#" title="Facebook">fb</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

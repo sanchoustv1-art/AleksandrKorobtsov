@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WorkHard — Знайди роботу мрії</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="container">
+      <a class='logo' href='/'>
+        <div class="logo-icon">W</div>
+        WorkHard
+      </a>
+
+      <nav class="nav">
+        <a href="#" class="active">Recommendations</a>
+        <a href='/resume'>Resume</a>
+        <a href="#" class="nav-dropdown">About us</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="header-icon">&#x2661;</div>
+        <div class="header-icon">&#x1F514;</div>
+        <a class='header-avatar' href='/account'>OK</a>
+      </div>
+
+      <button class="mobile-menu-btn" aria-label="Меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="container">
+      <h1>Find your <span class="accent">DREAM</span> job</h1>
+
+      <!-- Search Bar -->
+      <form action="search.html" class="search-bar">
+        <button type="button" class="search-bar-select">Choose a city</button>
+        <input type="text" class="search-bar-input" placeholder="Job title, company, or keyword...">
+        <a class='search-bar-btn' href='/search'>&#x1F50D;</a>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== TWO CARDS SECTION ===== -->
+  <section style="padding-bottom: 32px;">
+    <div class="container">
+      <div class="cards-row">
+
+        <!-- Card 1: Create Resume -->
+        <div class="card cta-card">
+          <div>
+            <h2>Create your resume now</h2>
+            <p>Build a professional ATS-friendly resume that gets you noticed by recruiters and passes automated screening systems.</p>
+
+            <div class="cta-stats">
+              <div class="cta-stat">
+                <span class="cta-stat-value">1,247</span>
+                <span class="cta-stat-label">Views</span>
+              </div>
+              <div class="cta-stat">
+                <span class="cta-stat-value">384</span>
+                <span class="cta-stat-label">Job applications</span>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <a class='btn btn-dark' href='/resume'>
+              Get started
+              <span class="btn-arrow">&#x2192;</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 2: Check CV -->
+        <div class="card cta-card">
+          <div>
+            <h2>Check your CV</h2>
+            <p>Check compatibility of your resume with vacancies</p>
+
+            <div class="cv-tags-list">
+              <div class="cv-tag-item">
+                <span class="cv-tag-dot orange"></span>
+                <span>UI/UX Designer</span>
+                <span class="tag" style="margin-left: auto;">June</span>
+              </div>
+              <div class="cv-tag-item">
+                <span class="cv-tag-dot green"></span>
+                <span>UI/UX Designer</span>
+                <span class="tag" style="margin-left: auto;">Middle</span>
+              </div>
+              <div class="cv-tag-item">
+                <span class="cv-tag-dot blue"></span>
+                <span>UI/UX Designer</span>
+                <span class="tag" style="margin-left: auto;">Senior</span>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <a href="#" class="see-all-link">See all CV &#x2192;</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RECOMMENDATIONS ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Recommendations</h2>
+        <a href="#" class="see-all-link">See all &#x2192;</a>
+      </div>
+
+      <div class="vacancy-grid">
+        <!-- Vacancy 1 -->
+        <div class="vacancy-card-item">
+          <div>
+            <div class="vacancy-card-top">
+              <div></div>
+              <div class="bookmark-icon">&#x2661;</div>
+            </div>
+            <h3><a href='/vacancy'>Trainee UI/UX Designer (English B2+)</a></h3>
+            <p class="vacancy-desc">Looking for a motivated trainee designer to join our product team. You will work on real projects and grow with mentorship.</p>
+          </div>
+          <div class="vacancy-card-bottom">
+            <div class="vacancy-card-meta">
+              <span class="vacancy-card-date">1 week ago</span>
+              <span class="vacancy-card-location">&#x1F4CD; Kyiv, Ukraine</span>
+            </div>
+            <a class='btn btn-dark btn-sm' href='/vacancy'>
+              Apply
+              <span class="btn-arrow" style="width: 20px; height: 20px; font-size: 0.75rem;">&#x2192;</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Vacancy 2 -->
+        <div class="vacancy-card-item">
+          <div>
+            <div class="vacancy-card-top">
+              <div></div>
+              <div class="bookmark-icon">&#x2661;</div>
+            </div>
+            <h3><a href='/vacancy'>Middle Frontend Developer (React)</a></h3>
+            <p class="vacancy-desc">Join our engineering team to build modern web applications using React, TypeScript, and cutting-edge technologies.</p>
+          </div>
+          <div class="vacancy-card-bottom">
+            <div class="vacancy-card-meta">
+              <span class="vacancy-card-date">3 days ago</span>
+              <span class="vacancy-card-location">&#x1F4CD; Remote</span>
+            </div>
+            <a class='btn btn-dark btn-sm' href='/vacancy'>
+              Apply
+              <span class="btn-arrow" style="width: 20px; height: 20px; font-size: 0.75rem;">&#x2192;</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Vacancy 3 -->
+        <div class="vacancy-card-item">
+          <div>
+            <div class="vacancy-card-top">
+              <div></div>
+              <div class="bookmark-icon">&#x2661;</div>
+            </div>
+            <h3><a href='/vacancy'>Senior Product Designer</a></h3>
+            <p class="vacancy-desc">We need an experienced product designer to lead design initiatives and create exceptional user experiences for our SaaS platform.</p>
+          </div>
+          <div class="vacancy-card-bottom">
+            <div class="vacancy-card-meta">
+              <span class="vacancy-card-date">5 days ago</span>
+              <span class="vacancy-card-location">&#x1F4CD; Lviv, Ukraine</span>
+            </div>
+            <a class='btn btn-dark btn-sm' href='/vacancy'>
+              Apply
+              <span class="btn-arrow" style="width: 20px; height: 20px; font-size: 0.75rem;">&#x2192;</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Vacancy 4 -->
+        <div class="vacancy-card-item">
+          <div>
+            <div class="vacancy-card-top">
+              <div></div>
+              <div class="bookmark-icon">&#x2661;</div>
+            </div>
+            <h3><a href='/vacancy'>Project Manager (Agile/Scrum)</a></h3>
+            <p class="vacancy-desc">Manage cross-functional teams and deliver successful projects. Experience with Jira and agile methodologies required.</p>
+          </div>
+          <div class="vacancy-card-bottom">
+            <div class="vacancy-card-meta">
+              <span class="vacancy-card-date">1 week ago</span>
+              <span class="vacancy-card-location">&#x1F4CD; Kyiv / Remote</span>
+            </div>
+            <a class='btn btn-dark btn-sm' href='/vacancy'>
+              Apply
+              <span class="btn-arrow" style="width: 20px; height: 20px; font-size: 0.75rem;">&#x2192;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <!-- Brand -->
+        <div class="footer-brand">
+          <a class='logo' href='/'>
+            <div class="logo-icon">W</div>
+            WorkHard
+          </a>
+          <p>Your AI-powered platform for finding the perfect job. Build ATS-friendly resumes, check vacancy compatibility, and stay updated on the latest opportunities.</p>
+        </div>
+
+        <!-- For Candidates -->
+        <div class="footer-links">
+          <h4>For Candidates</h4>
+          <a href="#">Vacancies</a>
+          <a href="#">Create Resume</a>
+          <a href="#">AI CV Check</a>
+          <a href="#">Career Tips</a>
+        </div>
+
+        <!-- For Employers -->
+        <div class="footer-links">
+          <h4>For Employers</h4>
+          <a href="#">Post a Vacancy</a>
+          <a href="#">Dashboard</a>
+          <a href="#">Pricing</a>
+        </div>
+
+        <!-- Company -->
+        <div class="footer-links">
+          <h4>Company</h4>
+          <a href="#">About Us</a>
+          <a href="#">Contact</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 WorkHard. All rights reserved.</span>
+        <div class="footer-social">
+          <a href="#" title="LinkedIn">in</a>
+          <a href="#" title="Twitter">X</a>
+          <a href="#" title="Instagram">ig</a>
+          <a href="#" title="Facebook">fb</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

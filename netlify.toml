@@ -1,0 +1,37 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/cv-builder"
+  to = "/cv-builder.html"
+  status = 200
+
+[[redirects]]
+  from = "/resume"
+  to = "/resume.html"
+  status = 200
+
+[[redirects]]
+  from = "/account"
+  to = "/account.html"
+  status = 200
+
+[[redirects]]
+  from = "/vacancy"
+  to = "/vacancy.html"
+  status = 200
+
+[[redirects]]
+  from = "/search"
+  to = "/search.html"
+  status = 200
+
+[[redirects]]
+  from = "/employer"
+  to = "/employer.html"
+  status = 200
+
+[[redirects]]
+  from = "/analysis"
+  to = "/analysis.html"
+  status = 200
